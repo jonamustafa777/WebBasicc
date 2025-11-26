@@ -1,10 +1,19 @@
-body {
+/* GLOBAL FIXES */
+* {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+html, body {
     margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* removes horizontal scroll */
     font-family: Arial, sans-serif;
     background-color: #fdfdf8;
     color: #333;
 }
 
+/* NAV */
 nav {
     width: 100%;
     background-color: #e9f7e9;
@@ -23,6 +32,7 @@ nav a {
     display: inline-block;
 }
 
+/* SECTION */
 .skin-section {
     padding: 60px 40px;
     display: flex;
@@ -49,25 +59,30 @@ nav a {
     align-items: center;
     gap: 40px;
     max-width: 1000px;
+    width: 100%;
 }
 
+/* IMAGE FIX — NO CROPPING + NO OVERFLOW */
 .skin-section .content img {
-    width: 600px;
-    height: 450px;
+    width: 350px;
+    height: auto;
     object-fit: cover;
     border-radius: 10px;
 }
 
+/* TEXT */
 .skin-section .content p {
     max-width: 400px;
     font-size: 18px;
     line-height: 1.6;
 }
 
+/* REVERSE LAYOUT */
 .reverse .content {
     flex-direction: row-reverse;
 }
 
+/* FOOTER */
 footer {
     background-color: #e9f7e9;
     padding: 30px 0;
@@ -82,10 +97,13 @@ footer p {
     opacity: 0.8;
 }
 
+/* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
+
     .skin-section .content {
         flex-direction: column;
         text-align: center;
+        gap: 20px;
     }
 
     .reverse .content {
@@ -93,7 +111,7 @@ footer p {
     }
 
     .skin-section .content img {
-        width: 120%;
+        width: 90%;
         height: auto;
     }
 

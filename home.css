@@ -1,16 +1,21 @@
+/* GLOBAL */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #fdfdf8;
     color: #333;
 }
+
 * {
     box-sizing: border-box;
     max-width: 100%;
 }
+
 html, body {
     overflow-x: hidden;
 }
+
+/* NAVBAR */
 nav {
     width: 100%;
     background-color: #e9f7e9;
@@ -29,6 +34,7 @@ nav a {
     display: inline-block;
 }
 
+/* HERO SECTION */
 .hero {
     position: relative;
     width: 100%;
@@ -37,9 +43,22 @@ nav a {
 .hero img {
     width: 100%;
     height: auto;
-    max-height: 600px;
+    max-height: 650px;
     object-fit: cover;
     display: block;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(0,0,0,0.4);
+    text-align: center;
+    width: 90%;
 }
 
 .hero-line {
@@ -47,10 +66,11 @@ nav a {
     top: 0;
     left: 0;
     width: 100%;
-    height: auto;
-    background-color: #cfe8cf;
+    height: 6px; /* thickness */
+    background-color: #cfe8cf; /* your green from the site */
 }
 
+/* GENERAL CONTENT SECTIONS */
 .section {
     display: flex;
     align-items: center;
@@ -60,25 +80,40 @@ nav a {
 }
 
 .section img {
-    width: 300px;
-    height: 300px;
+    width: 350px;
+    height: 350px;
     object-fit: cover;
     border-radius: 10px;
 }
 
 .section p {
-    max-width: 400px;
+    max-width: 450px;
     font-size: 18px;
     line-height: 1.6;
 }
 
+/* REVERSE FOR ALTERNATING LAYOUT */
 .reverse {
     flex-direction: row-reverse;
 }
+
+/* MOBILE RESPONSIVE */
 @media (max-width: 768px) {
+
+    .hero-text {
+        position: static;
+        text-align: center;
+        font-size: 28px;
+        margin-top: 20px;
+        padding: 0 20px;
+        color: #333;
+        text-shadow: none;
+    }
+
     .section {
         flex-direction: column;
         text-align: center;
+        padding: 40px 25px;
     }
 
     .reverse {
@@ -86,9 +121,14 @@ nav a {
     }
 
     .section img {
-        width: 90%;
-        height: auto;
-    }
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
 
     nav {
         justify-content: center;
@@ -99,17 +139,18 @@ nav a {
         margin: 10px;
     }
 }
+
+/* FOOTER */
 footer {
-background-color: #e9f7e9;
-padding: 30px 0;
-text-align: center;
-font-size: 16px;
-color: #333;
-margin-top: 40px;
+    background-color: #e9f7e9;
+    padding: 30px 0;
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+    margin-top: 40px;
 }
 
-
 footer p {
-margin: 0;
-opacity: 0.8;
+    margin: 0;
+    opacity: 0.8;
 }
